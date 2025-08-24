@@ -1,0 +1,158 @@
+/*
+This file contains the responsive styles for the Mamabebe theme.
+*/
+
+/* Media Queries
+-------------------------------------------------------------- */
+
+/* for 1024px or less */
+@media screen and (max-width: 1024px) {
+	.wrapper, #mainContent {
+		width: auto;
+		padding: 0 20px;
+	}
+
+	#leftCol {
+		width: 25%;
+	}
+
+	#rightCol {
+		width: 70%;
+	}
+
+	#banner .wrapper {
+		background-size: contain;
+	}
+
+	#buttonNav {
+		left: 250px;
+		width: 450px;
+		top: 70px;
+	}
+
+	#buttonNav a {
+		width: 110px;
+		height: 80px;
+		background-size: 450px;
+	}
+
+	#buttonNav a:hover#babies { background-position: 0px -90px; }
+	#buttonNav a:hover#women { background-position: 115px -90px; }
+	#buttonNav a:hover#children { background-position: 230px -90px; }
+	#buttonNav a:hover#toddlers { background-position: 345px -90px; }
+
+	#buttonNav #women { background-position: 115px 0px; }
+	#buttonNav #children { background-position: 230px 0px; }
+	#buttonNav #toddlers { background-position: 345px 0px; }
+
+	#topCTA {
+		left: 700px;
+	}
+}
+
+/* for 768px or less */
+@media screen and (max-width: 768px) {
+	#leftCol, #rightCol {
+		width: 100%;
+		float: none;
+		margin: 0;
+	}
+
+	#banner {
+		height: auto;
+		padding-bottom: 20px;
+	}
+
+	#banner .wrapper {
+		background: none;
+		height: auto;
+	}
+
+	#logo {
+		position: relative;
+		left: auto;
+		top: auto;
+		margin: 0 auto;
+	}
+
+	#buttonNav {
+		position: relative;
+		left: auto;
+		top: auto;
+		width: 100%;
+		margin-top: 20px;
+	}
+
+	#buttonNav a {
+		float: none;
+		margin: 0 auto 10px;
+	}
+
+	#topCTA {
+		position: relative;
+		left: auto;
+		top: auto;
+		width: 100%;
+		text-align: center;
+		margin-top: 20px;
+	}
+
+	#topCTA h1, #topCTA .for, #topCTA .free, #topCTA .call, #topCTA .or, #topCTA .pinkButton {
+		position: static;
+		display: block;
+		margin: 5px auto;
+	}
+
+	#bannerBottomBar .wrapper {
+		padding-left: 20px;
+	}
+
+	#rightCol h1 {
+		padding-left: 0;
+		background-position: bottom left;
+	}
+
+	#rightCol .featured_image {
+		float: none;
+		display: block;
+		margin: 10px auto;
+		transform: none;
+		-webkit-transform: none;
+		-moz-transform: none;
+	}
+
+	.fCol {
+		width: 100%;
+		margin: 0 0 20px 0;
+	}
+
+	#footerImage {
+		display: none;
+	}
+}
+
+/* for 480px or less */
+@media screen and (max-width: 480px) {
+	#buttonNav a {
+		width: 150px;
+		height: 110px;
+		background-size: 600px;
+	}
+
+	#buttonNav a:hover#babies { background-position: 0px -123px; }
+	#buttonNav a:hover#women { background-position: 155px -123px; }
+	#buttonNav a:hover#children { background-position: 310px -123px; }
+	#buttonNav a:hover#toddlers { background-position: 470px -123px; }
+
+	#buttonNav #women { background-position: 155px 0px; }
+	#buttonNav #children { background-position: 310px 0px; }
+	#buttonNav #toddlers { background-position: 470px 0px; }
+
+	#rightCol h1 {
+		font-size: 24px;
+	}
+
+	#rightCol, #rightCol p, #rightCol ol, #rightCol ul {
+		font-size: 13px;
+	}
+}

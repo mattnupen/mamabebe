@@ -9,7 +9,7 @@
 		<!-- meta tags should be handled by SEO plugin. I reccomend (http://yoast.com/wordpress/seo/) -->
 		
 		<!-- mobile optimized -->
-		<!--<meta name="viewport" content="width=device-width">-->
+		<meta name="viewport" content="width=device-width">
 		
 		
 		
@@ -50,6 +50,9 @@
 		
 		<!-- Print CSS -->
 		<link rel="stylesheet" type="text/css" media="print" href="<?php echo get_template_directory_uri(); ?>/library/css/print.css" />
+
+		<!-- Responsive CSS -->
+		<link rel="stylesheet" type="text/css" href="<?php echo get_template_directory_uri(); ?>/library/css/responsive.css" media="screen" />
 				
 		<!-- Credits to
 		Bones WP framework - http://themble.com/bones/
